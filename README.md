@@ -1,4 +1,7 @@
-<p><img src="assets/profile-banner.png" alt="Christopher Stueberitz, @stueberitz. Senior UX Designer at ImmoScout24 and Team Lead, Design Platform &amp; Consistency."></p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner-light.png">
+  <img src="assets/profile-banner.png" alt="Christopher Stueberitz, @stueberitz. Senior UX Designer at ImmoScout24 and Team Lead, Design Platform &amp; Consistency.">
+</picture>
 
 I'm a Senior UX Designer at ImmoScout24 and lead the Design Platform & Consistency team. We build COSMA, our design system for web, iOS and Android. I make it easier for teams to use the same components when they prototype with AI and when they build for production.
 
@@ -11,7 +14,9 @@ I'm a Senior UX Designer at ImmoScout24 and lead the Design Platform & Consisten
 ## What I work on
 
 <picture>
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/program-guide-light.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/program-guide.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/program-guide-light.gif">
   <img src="assets/program-guide.gif" alt="AI-ready design systems, Claude Design, Figma to code, and development for web, iOS and Android.">
 </picture>
 
@@ -46,7 +51,9 @@ I work with engineers on component changes for web, iOS and Android. We decide w
 ## GitHub activity
 
 <picture>
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/shipping-calendar-light.png">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/shipping-calendar.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/shipping-calendar-light.gif">
   <img src="assets/shipping-calendar.gif" alt="610 GitHub contributions from 28 November 2025 to 27 November 2026, including anonymized private activity. The last 26 weeks show 69 days with contributions.">
 </picture>
 
@@ -55,5 +62,8 @@ Snapshot from 27 November 2026. Includes anonymized contributions from private r
 ## Say hello
 
 <a href="https://github.com/stueberitz">
-  <img src="assets/github-contact.png" alt="Find Christopher Stueberitz on GitHub.">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="assets/github-contact-light.png">
+    <img src="assets/github-contact.png" alt="Find Christopher Stueberitz on GitHub.">
+  </picture>
 </a>
