@@ -7,11 +7,20 @@
 
 I'm a Senior UX Designer at ImmoScout24 and lead the Design Platform & Consistency team. We build COSMA, our design system for web, iOS and Android. I make it easier for teams to use the same components when they prototype with AI and when they build for production.
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/apartment.png">
-  <source type="image/webp" srcset="assets/apartment.webp">
-  <img src="assets/apartment.gif" alt="A dad and child roll a basketball across the living-room floor while the other dad switches on the bedroom lamp. Their Sphynx cat uses its scratching post in the study, beside a laptop with a tiny felt planet on screen.">
-</picture>
+<a href="assets/apartment-light.png#gh-light-mode-only">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/apartment-light.png">
+    <source type="image/webp" srcset="assets/apartment-light.webp">
+    <img src="assets/apartment-light.gif" alt="A dad and child roll a basketball across the living-room floor while the other dad switches on the bedroom lamp. Their Sphynx cat uses its scratching post in the study, beside a laptop with a tiny felt planet on screen.">
+  </picture>
+</a>
+<a href="assets/apartment.png#gh-dark-mode-only">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/apartment.png">
+    <source type="image/webp" srcset="assets/apartment.webp">
+    <img src="assets/apartment.gif" alt="A dad and child roll a basketball across the living-room floor while the other dad switches on the bedroom lamp. Their Sphynx cat uses its scratching post in the study, beside a laptop with a tiny felt planet on screen.">
+  </picture>
+</a>
 
 ## What I work on
 
