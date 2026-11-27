@@ -1,7 +1,9 @@
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/profile-banner-light.png">
+<a href="assets/profile-banner-light.png#gh-light-mode-only">
+  <img src="assets/profile-banner-light.png" alt="Christopher Stueberitz, @stueberitz. Senior UX Designer at ImmoScout24 and Team Lead, Design Platform &amp; Consistency.">
+</a>
+<a href="assets/profile-banner.png#gh-dark-mode-only">
   <img src="assets/profile-banner.png" alt="Christopher Stueberitz, @stueberitz. Senior UX Designer at ImmoScout24 and Team Lead, Design Platform &amp; Consistency.">
-</picture>
+</a>
 
 I'm a Senior UX Designer at ImmoScout24 and lead the Design Platform & Consistency team. We build COSMA, our design system for web, iOS and Android. I make it easier for teams to use the same components when they prototype with AI and when they build for production.
 
@@ -13,12 +15,18 @@ I'm a Senior UX Designer at ImmoScout24 and lead the Design Platform & Consisten
 
 ## What I work on
 
-<picture>
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/program-guide-light.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/program-guide.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/program-guide-light.gif">
-  <img src="assets/program-guide.gif" alt="AI-ready design systems, Claude Design, Figma to code, and development for web, iOS and Android.">
-</picture>
+<a href="assets/program-guide-light.png#gh-light-mode-only">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/program-guide-light.png">
+    <img src="assets/program-guide-light.gif" alt="AI-ready design systems, Claude Design, Figma to code, and development for web, iOS and Android.">
+  </picture>
+</a>
+<a href="assets/program-guide.png#gh-dark-mode-only">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/program-guide.png">
+    <img src="assets/program-guide.gif" alt="AI-ready design systems, Claude Design, Figma to code, and development for web, iOS and Android.">
+  </picture>
+</a>
 
 <details open>
 <summary><strong>Making design systems AI-ready</strong></summary>
@@ -50,20 +58,26 @@ I work with engineers on component changes for web, iOS and Android. We decide w
 
 ## GitHub activity
 
-<picture>
-  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/shipping-calendar-light.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/shipping-calendar.png">
-  <source media="(prefers-color-scheme: light)" srcset="assets/shipping-calendar-light.gif">
-  <img src="assets/shipping-calendar.gif" alt="610 GitHub contributions from 28 November 2025 to 27 November 2026, including anonymized private activity. The last 26 weeks show 69 days with contributions.">
-</picture>
+<a href="assets/shipping-calendar-light.png#gh-light-mode-only">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/shipping-calendar-light.png">
+    <img src="assets/shipping-calendar-light.gif" alt="610 GitHub contributions from 28 November 2025 to 27 November 2026, including anonymized private activity. The last 26 weeks show 69 days with contributions.">
+  </picture>
+</a>
+<a href="assets/shipping-calendar.png#gh-dark-mode-only">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/shipping-calendar.png">
+    <img src="assets/shipping-calendar.gif" alt="610 GitHub contributions from 28 November 2025 to 27 November 2026, including anonymized private activity. The last 26 weeks show 69 days with contributions.">
+  </picture>
+</a>
 
 Snapshot from 27 November 2026. Includes anonymized contributions from private repositories. [View the current GitHub contribution calendar](https://github.com/users/stueberitz/contributions).
 
 ## Say hello
 
-<a href="https://github.com/stueberitz">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="assets/github-contact-light.png">
-    <img src="assets/github-contact.png" alt="Find Christopher Stueberitz on GitHub.">
-  </picture>
+<a href="https://github.com/stueberitz#gh-light-mode-only">
+  <img src="assets/github-contact-light.png" alt="Find Christopher Stueberitz on GitHub.">
+</a>
+<a href="https://github.com/stueberitz#gh-dark-mode-only">
+  <img src="assets/github-contact.png" alt="Find Christopher Stueberitz on GitHub.">
 </a>
