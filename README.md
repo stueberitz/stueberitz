@@ -1,8 +1,16 @@
 <a href="assets/profile-banner-light.png#gh-light-mode-only">
-  <img src="assets/profile-banner-light.png" alt="Christopher Stueberitz, @stueberitz. Senior UX Designer at ImmoScout24 and Team Lead, Design Platform &amp; Consistency.">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-banner-light.png">
+    <source type="image/webp" srcset="assets/profile-banner-light.webp">
+    <img src="assets/profile-banner-light.gif" alt="Christopher Stueberitz, @stueberitz. Senior UX Designer at ImmoScout24 and Team Lead, Design Platform &amp; Consistency.">
+  </picture>
 </a>
 <a href="assets/profile-banner.png#gh-dark-mode-only">
-  <img src="assets/profile-banner.png" alt="Christopher Stueberitz, @stueberitz. Senior UX Designer at ImmoScout24 and Team Lead, Design Platform &amp; Consistency.">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/profile-banner.png">
+    <source type="image/webp" srcset="assets/profile-banner.webp">
+    <img src="assets/profile-banner.gif" alt="Christopher Stueberitz, @stueberitz. Senior UX Designer at ImmoScout24 and Team Lead, Design Platform &amp; Consistency.">
+  </picture>
 </a>
 
 I'm a Senior UX Designer at ImmoScout24 and lead the Design Platform & Consistency team. We build COSMA, our design system for web, iOS and Android. I make it easier for teams to use the same components when they prototype with AI and when they build for production.
@@ -70,17 +78,17 @@ I work with engineers on component changes for web, iOS and Android. We decide w
 <a href="assets/shipping-calendar-light.png#gh-light-mode-only">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/shipping-calendar-light.png">
-    <img src="assets/shipping-calendar-light.gif" alt="610 GitHub contributions from 28 November 2025 to 27 November 2026, including anonymized private activity. The last 26 weeks show 69 days with contributions.">
+    <img src="assets/shipping-calendar-light.gif" alt="634 GitHub contributions in the past year as of 2 December 2026, including anonymized private activity. The last 26 weeks show 73 days with contributions.">
   </picture>
 </a>
 <a href="assets/shipping-calendar.png#gh-dark-mode-only">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/shipping-calendar.png">
-    <img src="assets/shipping-calendar.gif" alt="610 GitHub contributions from 28 November 2025 to 27 November 2026, including anonymized private activity. The last 26 weeks show 69 days with contributions.">
+    <img src="assets/shipping-calendar.gif" alt="634 GitHub contributions in the past year as of 2 December 2026, including anonymized private activity. The last 26 weeks show 73 days with contributions.">
   </picture>
 </a>
 
-Snapshot from 27 November 2026. Includes anonymized contributions from private repositories. [View the current GitHub contribution calendar](https://github.com/users/stueberitz/contributions).
+Snapshot from 2 December 2026. Includes anonymized contributions from private repositories. [View the current GitHub contribution calendar](https://github.com/users/stueberitz/contributions).
 
 ## Say hello
 
